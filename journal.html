@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Trading Journal</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Tambah Trading</h1>
+
+<form id="tradeForm">
+
+<input type="date" id="date" required>
+
+<select id="pair">
+<option>EURUSD</option>
+<option>GBPUSD</option>
+<option>XAUUSD</option>
+<option>BTCUSD</option>
+</select>
+
+<select id="type">
+<option>BUY</option>
+<option>SELL</option>
+</select>
+
+<input type="number" id="lot" placeholder="Lot">
+
+<input type="number" id="profit" placeholder="Profit / Loss">
+
+<textarea id="note" placeholder="Catatan Trading"></textarea>
+
+<button type="submit">
+Simpan Trading
+</button>
+
+</form>
+
+<hr>
+
+<h2>Riwayat Trading</h2>
+
+<div id="history"></div>
+
+</div>
+
+<script src="js/storage.js"></script>
+
+</body>
+</html>
